@@ -4,7 +4,7 @@
 
 
 
-<h1>🚀 Weekly Sales Opportunity Mailer</h1>
+<h1>🚀 WEEKLY SALES OPPORTUNITY MAILER</h1>
 
 
 
@@ -28,15 +28,15 @@
 
 
 
-The \*\*Weekly Sales Opportunity Mailer\*\* is an end-to-end Business Intelligence and desktop automation project designed to identify high-potential products from weekly sales performance data and automatically deliver actionable reports.
+<p>The <b>Weekly Sales Opportunity Mailer</b> is an end-to-end Business Intelligence and desktop automation project designed to identify high-potential products from weekly performance data and automatically distribute actionable reports.</p>
 
 
 
-The solution combines \*\*Power BI, Microsoft Excel, Power Automate Desktop, PowerShell, CSV processing and HTML email reporting\*\* to transform a repetitive reporting process into an automated workflow.
+<p>The solution integrates <b>Power BI, Microsoft Excel, Power Automate Desktop, PowerShell, CSV processing and HTML email reporting</b> to convert a repetitive reporting process into a structured automated workflow.</p>
 
 
 
-Instead of manually reviewing product data, filtering opportunities, preparing reports, sending emails and maintaining records, this solution automates the reporting cycle — making the process more structured, consistent and efficient.
+<p>From analysing product performance and identifying qualifying opportunities to generating emails, archiving reports and recording execution details, the workflow automates multiple steps of the weekly reporting cycle.</p>
 
 
 
@@ -48,33 +48,37 @@ Instead of manually reviewing product data, filtering opportunities, preparing r
 
 
 
-Businesses regularly analyse weekly product performance to identify products that meet specific revenue and performance requirements.
+<p>Businesses working with weekly product-performance data need to identify products that meet specific performance and revenue requirements.</p>
 
 
 
-However, the reporting process often involves repetitive manual tasks:
+<p>Traditionally, this process may involve manually:</p>
 
 
 
-\- Reviewing weekly product performance.
+<ul>
 
-\- Identifying products that meet business criteria.
+<li>Reviewing product-performance datasets.</li>
 
-\- Filtering and extracting relevant records.
+<li>Identifying products meeting business criteria.</li>
 
-\- Preparing reports for stakeholders.
+<li>Filtering and extracting relevant records.</li>
 
-\- Sending reports through email.
+<li>Preparing reports for stakeholders.</li>
 
-\- Maintaining historical reports and execution records.
+<li>Sending reports through email.</li>
+
+<li>Maintaining historical report files and execution records.</li>
+
+</ul>
 
 
 
-When performed every week, these tasks consume time and can introduce inconsistencies.
+<p>Repeating these tasks every week can consume operational time and introduce inconsistencies.</p>
 
 
 
-<p><b>The objective:</b> Build a workflow that automatically identifies qualifying sales opportunities and delivers a structured report without manually repeating the entire reporting process.</p>
+<p><b>Business objective:</b> Automate the identification, reporting, distribution and record-keeping of qualifying sales opportunities.</p>
 
 
 
@@ -86,29 +90,33 @@ When performed every week, these tasks consume time and can introduce inconsiste
 
 
 
-I built an integrated Business Intelligence and automation workflow that:
+<p>I developed a Business Intelligence and automation workflow that connects data analysis with automated reporting.</p>
 
 
 
-\- Analyses weekly product performance through Power BI.
+<ul>
 
-\- Applies predefined business rules to identify qualifying opportunities.
+<li><b>Analyse:</b> Visualise and monitor weekly product performance in Power BI.</li>
 
-\- Exports the filtered report into CSV format.
+<li><b>Identify:</b> Apply predefined business rules to identify qualifying opportunities.</li>
 
-\- Processes the exported data using Power Automate Desktop.
+<li><b>Extract:</b> Export relevant records into CSV format.</li>
 
-\- Dynamically generates an HTML email report.
+<li><b>Automate:</b> Process the exported file using Power Automate Desktop.</li>
 
-\- Sends the report automatically through Gmail SMTP.
+<li><b>Report:</b> Dynamically generate a structured HTML email.</li>
 
-\- Archives the processed CSV file.
+<li><b>Distribute:</b> Automatically send the report through Gmail SMTP.</li>
 
-\- Maintains an execution log with timestamp and process status.
+<li><b>Archive:</b> Store processed report files.</li>
+
+<li><b>Track:</b> Maintain execution logs containing timestamps and process status.</li>
+
+</ul>
 
 
 
-<p align="center"><b>Analytics → Opportunity Identification → Automation → Email Reporting → Archiving → Logging</b></p>
+<p align="center"><b>ANALYSE → IDENTIFY → AUTOMATE → REPORT → DISTRIBUTE → ARCHIVE</b></p>
 
 
 
@@ -120,23 +128,49 @@ I built an integrated Business Intelligence and automation workflow that:
 
 
 
-Products are included in the opportunity report only when they satisfy all three conditions:
+<p>A product is included in the automated opportunity report only when it satisfies all three business conditions:</p>
 
 
 
-| Business Metric | Condition |
+<table>
 
-|---|---|
+<tr>
 
-| High Opportunity Flag | 1 |
+<th>Business Metric</th>
 
-| Last Week Position | ≤ 20 |
+<th>Condition</th>
 
-| Last Week Revenue | ≥ 50,000 |
+</tr>
+
+<tr>
+
+<td>High Opportunity Flag</td>
+
+<td>1</td>
+
+</tr>
+
+<tr>
+
+<td>Last Week Position</td>
+
+<td>≤ 20</td>
+
+</tr>
+
+<tr>
+
+<td>Last Week Revenue</td>
+
+<td>≥ 50,000</td>
+
+</tr>
+
+</table>
 
 
 
-These rules ensure that the reporting workflow focuses on products meeting the predefined business requirements.
+<p>These conditions ensure that the reporting workflow focuses on products meeting the predefined opportunity requirements.</p>
 
 
 
@@ -148,29 +182,33 @@ These rules ensure that the reporting workflow focuses on products meeting the p
 
 
 
-The Power BI dashboard provides an interactive overview of weekly product performance and qualifying sales opportunities.
+<p>The dashboard provides an interactive overview of weekly product performance and qualifying sales opportunities.</p>
 
 
 
-\*\*Dashboard capabilities:\*\*
+<p><b>Dashboard capabilities:</b></p>
 
 
 
-\- KPI-based performance overview.
+<ul>
 
-\- Total opportunity revenue.
+<li>Performance KPI overview.</li>
 
-\- Average product position.
+<li>Total opportunity revenue monitoring.</li>
 
-\- Country-wise performance analysis.
+<li>Average product position analysis.</li>
 
-\- Weekly revenue trend analysis.
+<li>Country-wise performance comparison.</li>
 
-\- Product-level opportunity tracking.
+<li>Weekly revenue trend analysis.</li>
 
-\- Interactive visual exploration.
+<li>Product-level opportunity tracking.</li>
 
-\- Detailed opportunity records.
+<li>Interactive visual analysis.</li>
+
+<li>Detailed opportunity records.</li>
+
+</ul>
 
 
 
@@ -178,7 +216,15 @@ The Power BI dashboard provides an interactive overview of weekly product perfor
 
 
 
-!\[Executive Overview](Screenshots/01\_Executive\_Overview.png)
+<p>Provides a consolidated overview of product opportunities, revenue performance, weekly trends and country-level distribution.</p>
+
+
+
+<p align="center">
+
+<img src="Screenshots/01\_Executive\_Overview.png" alt="Executive Overview Dashboard" width="100%">
+
+</p>
 
 
 
@@ -186,7 +232,15 @@ The Power BI dashboard provides an interactive overview of weekly product perfor
 
 
 
-!\[Opportunity Details](Screenshots/02\_Opportunity\_Details.png)
+<p>Displays the detailed records of products satisfying the configured opportunity criteria.</p>
+
+
+
+<p align="center">
+
+<img src="Screenshots/02\_Opportunity\_Details.png" alt="Opportunity Details Dashboard" width="100%">
+
+</p>
 
 
 
@@ -198,35 +252,51 @@ The Power BI dashboard provides an interactive overview of weekly product perfor
 
 
 
-```mermaid
+<p align="center">
 
-flowchart TD
+<b>Weekly Product Data</b><br>
 
-&#x20;   A\[Weekly Product Performance Data] --> B\[Microsoft Excel / Data Files]
+↓<br>
 
-&#x20;   B --> C\[Power BI]
+<b>Microsoft Excel / Data Files</b><br>
 
-&#x20;   C --> D\[Power Query Data Transformation]
+↓<br>
 
-&#x20;   D --> E\[DAX Business Rules]
+<b>Power BI \& Power Query</b><br>
 
-&#x20;   E --> F\[Opportunity Dashboard]
+↓<br>
 
-&#x20;   F --> G\[Export Opportunity CSV]
+<b>DAX Business Rules</b><br>
 
-&#x20;   G --> H\[Power Automate Desktop]
+↓<br>
 
-&#x20;   H --> I\[Read and Filter CSV]
+<b>Opportunity Dashboard</b><br>
 
-&#x20;   I --> J\[Generate Dynamic HTML Report]
+↓<br>
 
-&#x20;   J --> K\[Send Automated Email]
+<b>CSV Export</b><br>
 
-&#x20;   K --> L\[Archive CSV]
+↓<br>
 
-&#x20;   L --> M\[Execution Logging]
+<b>Power Automate Desktop</b><br>
 
-```
+↓<br>
+
+<b>Data Processing \& Filtering</b><br>
+
+↓<br>
+
+<b>Dynamic HTML Email Generation</b><br>
+
+↓<br>
+
+<b>Automated Email Delivery</b><br>
+
+↓<br>
+
+<b>CSV Archiving \& Execution Logging</b>
+
+</p>
 
 
 
@@ -238,27 +308,89 @@ flowchart TD
 
 
 
-| Technology | Purpose |
+<table>
 
-|---|---|
+<tr>
 
-| \*\*Microsoft Power BI\*\* | Interactive dashboards and performance analysis |
+<th>Technology</th>
 
-| \*\*Microsoft Excel\*\* | Spreadsheet-based data handling and supporting workflow |
+<th>Application</th>
 
-| \*\*Power Query\*\* | Data cleaning and transformation |
+</tr>
 
-| \*\*DAX\*\* | Business rules and opportunity identification logic |
+<tr>
 
-| \*\*Power Automate Desktop\*\* | Desktop workflow automation |
+<td><b>Microsoft Power BI</b></td>
 
-| \*\*PowerShell\*\* | Project setup and command-line file management |
+<td>Interactive dashboards and business performance analysis</td>
 
-| \*\*CSV\*\* | Data transfer between reporting and automation stages |
+</tr>
 
-| \*\*HTML\*\* | Dynamic formatting of automated email reports |
+<tr>
 
-| \*\*Gmail SMTP\*\* | Automated email delivery |
+<td><b>Microsoft Excel</b></td>
+
+<td>Spreadsheet-based data handling and supporting data workflow</td>
+
+</tr>
+
+<tr>
+
+<td><b>Power Query</b></td>
+
+<td>Data cleaning, transformation and preparation</td>
+
+</tr>
+
+<tr>
+
+<td><b>DAX</b></td>
+
+<td>Business rules and opportunity identification logic</td>
+
+</tr>
+
+<tr>
+
+<td><b>Power Automate Desktop</b></td>
+
+<td>Desktop workflow automation and report distribution</td>
+
+</tr>
+
+<tr>
+
+<td><b>PowerShell</b></td>
+
+<td>Project setup and command-line file management</td>
+
+</tr>
+
+<tr>
+
+<td><b>CSV</b></td>
+
+<td>Data transfer between reporting and automation stages</td>
+
+</tr>
+
+<tr>
+
+<td><b>HTML</b></td>
+
+<td>Dynamic formatting of automated email reports</td>
+
+</tr>
+
+<tr>
+
+<td><b>Gmail SMTP</b></td>
+
+<td>Automated email delivery</td>
+
+</tr>
+
+</table>
 
 
 
@@ -270,71 +402,75 @@ flowchart TD
 
 
 
-<h3>1. CSV File Processing</h3>
+<h3>📂 CSV File Processing</h3>
 
 
 
-The automation reads the exported opportunity dataset and processes the records using Power Automate Desktop.
+<p>The automation reads the exported opportunity dataset and processes the records using Power Automate Desktop.</p>
 
 
 
-<h3>2. Automated Filtering</h3>
+<h3>🔎 Automated Filtering</h3>
 
 
 
-The workflow applies the configured opportunity conditions to process qualifying records.
+<p>The workflow applies the configured opportunity conditions to ensure that qualifying records are processed.</p>
 
 
 
-<h3>3. Opportunity Count Calculation</h3>
+<h3>🔢 Opportunity Count Calculation</h3>
 
 
 
-The flow calculates the number of qualifying records identified during the execution.
+<p>The automation calculates the number of qualifying records identified during the execution.</p>
 
 
 
-<h3>4. Dynamic HTML Email Generation</h3>
+<h3>📧 Dynamic HTML Email Generation</h3>
 
 
 
-The qualifying records are converted into a structured HTML table, making the email report easier to read and review.
+<p>The qualifying records are converted into a dynamically generated HTML table, creating a structured and readable email report.</p>
 
 
 
-<h3>5. Automated Email Distribution</h3>
+<h3>📨 Automated Email Distribution</h3>
 
 
 
-The generated report is sent through Gmail SMTP without manually preparing and sending the email.
+<p>The generated report is automatically sent through Gmail SMTP, eliminating the need to manually prepare and send the report.</p>
 
 
 
-<h3>6. File Archiving</h3>
+<h3>🗄️ File Archiving</h3>
 
 
 
-The processed CSV is copied into the Archive directory to maintain a record of report outputs.
+<p>The processed CSV report is copied into the Archive directory to maintain a record of the report output.</p>
 
 
 
-<h3>7. Execution Logging</h3>
+<h3>📝 Execution Logging</h3>
 
 
 
-The automation maintains a log containing:
+<p>The workflow maintains execution records containing:</p>
 
 
 
-\- Execution timestamp.
+<ul>
 
-\- Report name.
+<li>Execution timestamp.</li>
 
-\- Opportunity count.
+<li>Report name.</li>
 
-\- Email delivery status.
+<li>Opportunity count.</li>
 
-\- CSV archival status.
+<li>Email delivery status.</li>
+
+<li>CSV archival status.</li>
+
+</ul>
 
 
 
@@ -346,29 +482,37 @@ The automation maintains a log containing:
 
 
 
-The automation dynamically generates an HTML email containing the qualifying product opportunities.
+<p>The workflow generates a dynamically populated HTML email containing the qualifying sales opportunities.</p>
 
 
 
-The report includes:
+<p><b>The email report includes:</b></p>
 
 
 
-\- Report heading.
+<ul>
 
-\- Opportunity identification criteria.
+<li>Report heading.</li>
 
-\- Dynamically generated product table.
+<li>Opportunity identification criteria.</li>
 
-\- Country and product details.
+<li>Structured product information.</li>
 
-\- Order information.
+<li>Country and product details.</li>
 
-\- Revenue and performance details.
+<li>Order information.</li>
+
+<li>Revenue and performance details.</li>
+
+</ul>
 
 
 
-!\[Automated Email Report](Screenshots/03\_Automated\_Email.png)
+<p align="center">
+
+<img src="Screenshots/03\_Automated\_Email.png" alt="Automated HTML Email Report" width="100%">
+
+</p>
 
 
 
@@ -380,71 +524,65 @@ The report includes:
 
 
 
-The desktop automation connects the reporting stages and handles:
+<p>The desktop automation connects the reporting stages and handles the complete report-processing workflow.</p>
 
 
 
-\- CSV file validation.
+<ul>
 
-\- CSV reading.
+<li>CSV file validation.</li>
 
-\- Data filtering.
+<li>CSV reading.</li>
 
-\- Opportunity count calculation.
+<li>Data filtering.</li>
 
-\- Dynamic HTML generation.
+<li>Opportunity count calculation.</li>
 
-\- Email delivery.
+<li>Dynamic HTML generation.</li>
 
-\- CSV archiving.
+<li>Email delivery.</li>
 
-\- Execution logging.
+<li>CSV archiving.</li>
 
+<li>Execution logging.</li>
 
-
-<h3>Workflow Screenshots</h3>
-
-
-
-<details>
-
-<summary><b>Automation Flow – Part 1</b></summary>
+</ul>
 
 
 
-!\[Automation Flow Part 1](Screenshots/04\_Automation\_Flow(1-10).png)
+<h3>Automation Flow – Part 1</h3>
 
 
 
-</details>
+<p align="center">
+
+<img src="Screenshots/04\_Automation\_Flow(1-10).png" alt="Automation Flow Part 1" width="100%">
+
+</p>
 
 
 
-<details>
-
-<summary><b>Automation Flow – Part 2</b></summary>
+<h3>Automation Flow – Part 2</h3>
 
 
 
-!\[Automation Flow Part 2](Screenshots/05\_Automation\_Flow(10-17).png)
+<p align="center">
+
+<img src="Screenshots/05\_Automation\_Flow(10-17).png" alt="Automation Flow Part 2" width="100%">
+
+</p>
 
 
 
-</details>
+<h3>Automation Flow – Part 3</h3>
 
 
 
-<details>
+<p align="center">
 
-<summary><b>Automation Flow – Part 3</b></summary>
+<img src="Screenshots/06\_Automation\_Flow(17-24).png" alt="Automation Flow Part 3" width="100%">
 
-
-
-!\[Automation Flow Part 3](Screenshots/06\_Automation\_Flow(17-24).png)
-
-
-
-</details>
+</p>
 
 
 
@@ -452,31 +590,35 @@ The desktop automation connects the reporting stages and handles:
 
 
 
-<h2>📝 Execution Log</h2>
+<h2>📝 Execution Log \& Traceability</h2>
 
 
 
-Each successful execution records important reporting and automation information.
+<p>Each successful execution records important reporting and automation information to maintain visibility into the workflow.</p>
 
 
 
-Example:
+<p><b>Example execution record:</b></p>
 
 
 
-```text
+<pre>
 
 \[2026-11-30 16:34:18] | Weekly Sales Opportunity Report | Opportunities: 42 | Email sent successfully | CSV archived successfully
 
-```
+</pre>
 
 
 
-The log provides visibility into completed executions and helps maintain a record of report distribution and file archiving.
+<p>The log helps track completed executions, report distribution and archival status.</p>
 
 
 
-!\[Execution Log](Screenshots/07\_Execution\_Log.png)
+<p align="center">
+
+<img src="Screenshots/07\_Execution\_Log.png" alt="Execution Log" width="100%">
+
+</p>
 
 
 
@@ -488,7 +630,7 @@ The log provides visibility into completed executions and helps maintain a recor
 
 
 
-```text
+<pre>
 
 PowerBI\_Automation\_Project/
 
@@ -542,7 +684,7 @@ PowerBI\_Automation\_Project/
 
 └── README.md
 
-```
+</pre>
 
 
 
@@ -554,21 +696,79 @@ PowerBI\_Automation\_Project/
 
 
 
-| Business Challenge | Implemented Solution | Business Benefit |
+<table>
 
-|---|---|---|
+<tr>
 
-| Manual opportunity identification | Rule-based filtering | Consistent opportunity identification |
+<th>Business Challenge</th>
 
-| Repetitive report preparation | Dynamic HTML report generation | Reduced repetitive reporting work |
+<th>Implemented Solution</th>
 
-| Manual report distribution | Automated email delivery | Streamlined report distribution |
+<th>Business Benefit</th>
 
-| Manual file management | Automated CSV archiving | Organized report records |
+</tr>
 
-| Limited execution visibility | Timestamp-based logging | Improved traceability |
+<tr>
 
-| Disconnected reporting tasks | Integrated BI and automation workflow | More structured reporting operations |
+<td>Manual opportunity identification</td>
+
+<td>Rule-based opportunity filtering</td>
+
+<td>Consistent opportunity identification</td>
+
+</tr>
+
+<tr>
+
+<td>Repetitive report preparation</td>
+
+<td>Dynamic HTML report generation</td>
+
+<td>Reduced repetitive reporting effort</td>
+
+</tr>
+
+<tr>
+
+<td>Manual report distribution</td>
+
+<td>Automated email delivery</td>
+
+<td>Streamlined reporting distribution</td>
+
+</tr>
+
+<tr>
+
+<td>Manual file management</td>
+
+<td>Automated CSV archiving</td>
+
+<td>Organised reporting records</td>
+
+</tr>
+
+<tr>
+
+<td>Limited execution visibility</td>
+
+<td>Timestamp-based logging</td>
+
+<td>Improved traceability</td>
+
+</tr>
+
+<tr>
+
+<td>Disconnected reporting tasks</td>
+
+<td>Integrated BI and automation workflow</td>
+
+<td>More structured reporting operations</td>
+
+</tr>
+
+</table>
 
 
 
@@ -580,29 +780,29 @@ PowerBI\_Automation\_Project/
 
 
 
-Through this project, I gained practical experience in:
+<ul>
 
+<li>Developing interactive dashboards using Power BI.</li>
 
+<li>Data transformation and preparation using Power Query.</li>
 
-\- Building interactive dashboards in Power BI.
+<li>Implementing business rules using DAX.</li>
 
-\- Data transformation using Power Query.
+<li>Working with Microsoft Excel and CSV data workflows.</li>
 
-\- Business rule implementation using DAX.
+<li>Building desktop automation using Power Automate Desktop.</li>
 
-\- Working with Microsoft Excel and CSV workflows.
+<li>Generating dynamic HTML email content.</li>
 
-\- Building desktop automation workflows using Power Automate Desktop.
+<li>Integrating automated email delivery using SMTP.</li>
 
-\- Dynamically generating HTML content.
+<li>Automating file archiving and execution logging.</li>
 
-\- Integrating email delivery through SMTP.
+<li>Using PowerShell for project setup and file management.</li>
 
-\- Automating file archiving and execution logging.
+<li>Integrating Business Intelligence with operational automation.</li>
 
-\- Using PowerShell for project setup and file management.
-
-\- Integrating Business Intelligence with process automation.
+</ul>
 
 
 
@@ -614,17 +814,21 @@ Through this project, I gained practical experience in:
 
 
 
-\- Scheduled automation execution.
+<ul>
 
-\- Automated Power BI dataset refresh.
+<li>Scheduled execution of the automation.</li>
 
-\- Country-specific report distribution using Owner Email.
+<li>Automated Power BI dataset refresh.</li>
 
-\- Exception handling and failure notifications.
+<li>Country-specific email distribution using Owner Email.</li>
 
-\- Fully automated reporting without manual CSV export.
+<li>Exception handling and failure notifications.</li>
 
-\- Integration with additional business reporting systems.
+<li>Fully automated reporting without manual CSV export.</li>
+
+<li>Integration with additional business reporting systems.</li>
+
+</ul>
 
 
 
@@ -636,11 +840,15 @@ Through this project, I gained practical experience in:
 
 
 
-<h3>📊 From weekly sales data to actionable business opportunities.</h3>
+<h2>📊 Turning Data into Decisions</h2>
 
 
 
-<b>Business Intelligence • Reporting Automation • Process Efficiency</b>
+<p><b>Business Intelligence | Process Automation | Operational Efficiency</b></p>
+
+
+
+<p>From weekly product analysis to automated opportunity reporting.</p>
 
 
 
