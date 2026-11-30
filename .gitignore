@@ -1,0 +1,18 @@
+# Sensitive credentials
+.env
+*.env
+credentials.json
+secrets.json
+*password*
+*credential*
+
+# Temporary and backup files
+*.tmp
+*.bak
+~$*
+
+# Personal execution logs
+Logs/RunLog.txt
+
+# Power BI temporary files
+*.pbit.tmp

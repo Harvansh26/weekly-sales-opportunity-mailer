@@ -1,0 +1,101 @@
+Country,Keyword,Order Code,Fiscal Week,Last Week Position,Last Week Revenue,High Opportunity Flag,Owner Email
+USA,wireless earbuds,ORD-2026-0001,12,8,125000,1,alex.morgan@example.com
+GBR,standing desk,ORD-2026-0002,15,14,78000,1,olivia.bennett@example.com
+IND,smart watch,ORD-2026-0003,18,12,95000,1,rahul.sharma@example.com
+DEU,mechanical keyboard,ORD-2026-0004,21,6,112000,1,anna.mueller@example.com
+AUS,portable monitor,ORD-2026-0005,9,19,56000,1,james.wilson@example.com
+USA,bluetooth speaker,ORD-2026-0006,23,35,42000,0,emma.johnson@example.com
+GBR,coffee maker,ORD-2026-0007,26,18,87000,1,liam.carter@example.com
+IND,laptop stand,ORD-2026-0008,28,9,68000,1,priya.verma@example.com
+DEU,noise cancelling headphones,ORD-2026-0009,30,15,145000,1,felix.schneider@example.com
+AUS,fitness tracker,ORD-2026-0010,32,11,62000,1,charlotte.evans@example.com
+USA,air fryer,ORD-2026-0011,34,42,38000,0,noah.davis@example.com
+GBR,wireless mouse,ORD-2026-0012,36,17,74000,1,harry.thompson@example.com
+IND,portable charger,ORD-2026-0013,38,20,55000,1,amit.patel@example.com
+DEU,smart home camera,ORD-2026-0014,40,13,89000,1,lena.fischer@example.com
+AUS,robot vacuum,ORD-2026-0015,42,7,132000,1,william.brown@example.com
+USA,tablet case,ORD-2026-0016,44,61,25000,0,ava.martin@example.com
+GBR,4k monitor,ORD-2026-0017,46,16,118000,1,george.hall@example.com
+IND,usb c hub,ORD-2026-0018,48,5,72000,1,neha.kapoor@example.com
+DEU,smart tv,ORD-2026-0019,50,22,98000,0,jonas.weber@example.com
+AUS,water purifier,ORD-2026-0020,52,10,155000,1,amelia.clark@example.com
+USA,smart watch,ORD-2026-0021,2,18,64000,1,ethan.walker@example.com
+GBR,wireless earbuds,ORD-2026-0022,4,12,102000,1,sophie.reed@example.com
+IND,mechanical keyboard,ORD-2026-0023,6,15,83000,1,vikram.singh@example.com
+DEU,standing desk,ORD-2026-0024,8,3,175000,1,marie.becker@example.com
+AUS,bluetooth speaker,ORD-2026-0025,10,20,51000,1,liam.taylor@example.com
+USA,coffee maker,ORD-2026-0026,11,44,39000,0,grace.lee@example.com
+GBR,portable monitor,ORD-2026-0027,13,21,58000,0,daniel.white@example.com
+IND,noise cancelling headphones,ORD-2026-0028,16,9,127000,1,ananya.rao@example.com
+DEU,laptop stand,ORD-2026-0029,19,18,69000,1,paul.hoffmann@example.com
+AUS,air fryer,ORD-2026-0030,22,14,91000,1,oliver.king@example.com
+USA,fitness tracker,ORD-2026-0031,24,26,47000,0,zoe.adams@example.com
+GBR,robot vacuum,ORD-2026-0032,27,7,168000,1,freya.hughes@example.com
+IND,wireless mouse,ORD-2026-0033,29,16,61000,1,arjun.malhotra@example.com
+DEU,portable charger,ORD-2026-0034,31,11,73000,1,clara.wagner@example.com
+AUS,smart home camera,ORD-2026-0035,33,19,88000,1,ethan.scott@example.com
+USA,4k monitor,ORD-2026-0036,35,8,142000,1,mia.robinson@example.com
+GBR,usb c hub,ORD-2026-0037,37,13,66000,1,benjamin.green@example.com
+IND,smart tv,ORD-2026-0038,39,24,110000,0,sneha.iyer@example.com
+DEU,water purifier,ORD-2026-0039,41,17,54000,1,leon.krause@example.com
+AUS,tablet case,ORD-2026-0040,43,58,22000,0,harper.morris@example.com
+USA,standing desk,ORD-2026-0041,45,5,189000,1,logan.wood@example.com
+GBR,smart watch,ORD-2026-0042,47,19,58000,1,amelie.foster@example.com
+IND,bluetooth speaker,ORD-2026-0043,49,6,98000,1,rohan.gupta@example.com
+DEU,wireless earbuds,ORD-2026-0044,51,14,121000,1,emilia.schwarz@example.com
+AUS,mechanical keyboard,ORD-2026-0045,3,18,79000,1,thomas.miller@example.com
+USA,portable monitor,ORD-2026-0046,5,32,46000,0,ella.turner@example.com
+GBR,air fryer,ORD-2026-0047,7,10,87000,1,arthur.collins@example.com
+IND,coffee maker,ORD-2026-0048,14,20,52000,1,isha.mehta@example.com
+DEU,robot vacuum,ORD-2026-0049,17,4,199000,1,ben.schmidt@example.com
+AUS,laptop stand,ORD-2026-0050,20,12,68000,1,olivia.ward@example.com
+USA,noise cancelling headphones,ORD-2026-0051,25,15,115000,1,caleb.young@example.com
+GBR,portable charger,ORD-2026-0052,28,28,43000,0,alice.baker@example.com
+IND,smart home camera,ORD-2026-0053,30,7,93000,1,manish.kumar@example.com
+DEU,fitness tracker,ORD-2026-0054,32,19,57000,1,greta.lang@example.com
+AUS,wireless mouse,ORD-2026-0055,34,13,71000,1,jack.anderson@example.com
+USA,smart tv,ORD-2026-0056,36,47,62000,0,lily.hernandez@example.com
+GBR,water purifier,ORD-2026-0057,38,11,136000,1,edward.ross@example.com
+IND,4k monitor,ORD-2026-0058,40,16,108000,1,kavya.nair@example.com
+DEU,tablet case,ORD-2026-0059,42,63,18000,0,stefan.bauer@example.com
+AUS,standing desk,ORD-2026-0060,44,9,158000,1,grace.mitchell@example.com
+USA,mechanical keyboard,ORD-2026-0061,46,18,77000,1,ryan.phillips@example.com
+GBR,bluetooth speaker,ORD-2026-0062,48,20,53000,1,scarlett.ellis@example.com
+IND,air fryer,ORD-2026-0063,50,22,89000,0,deepak.roy@example.com
+DEU,coffee maker,ORD-2026-0064,52,6,105000,1,laura.keller@example.com
+AUS,smart watch,ORD-2026-0065,1,17,64000,1,harry.jackson@example.com
+USA,robot vacuum,ORD-2026-0066,3,12,145000,1,sofia.perez@example.com
+GBR,laptop stand,ORD-2026-0067,6,23,49000,0,william.bell@example.com
+IND,wireless earbuds,ORD-2026-0068,8,8,122000,1,simran.kaur@example.com
+DEU,portable monitor,ORD-2026-0069,10,19,59000,1,niklas.fuchs@example.com
+AUS,noise cancelling headphones,ORD-2026-0070,12,5,185000,1,amelia.harris@example.com
+USA,usb c hub,ORD-2026-0071,14,30,36000,0,owen.murphy@example.com
+GBR,smart home camera,ORD-2026-0072,16,14,83000,1,evie.wright@example.com
+IND,fitness tracker,ORD-2026-0073,18,10,76000,1,shreya.das@example.com
+DEU,wireless mouse,ORD-2026-0074,20,18,67000,1,matthias.krueger@example.com
+AUS,4k monitor,ORD-2026-0075,22,16,132000,1,liam.martin@example.com
+USA,water purifier,ORD-2026-0076,24,38,48000,0,ava.campbell@example.com
+GBR,tablet case,ORD-2026-0077,26,9,57000,1,frederick.price@example.com
+IND,standing desk,ORD-2026-0078,28,3,193000,1,akshay.jain@example.com
+DEU,smart watch,ORD-2026-0079,30,20,56000,1,heidi.meyer@example.com
+AUS,coffee maker,ORD-2026-0080,32,27,45000,0,william.davis@example.com
+USA,portable charger,ORD-2026-0081,34,11,78000,1,elizabeth.torres@example.com
+GBR,robot vacuum,ORD-2026-0082,36,17,119000,1,henry.evans@example.com
+IND,bluetooth speaker,ORD-2026-0083,38,13,63000,1,neeraj.bose@example.com
+DEU,air fryer,ORD-2026-0084,40,15,92000,1,sophie.lange@example.com
+AUS,mechanical keyboard,ORD-2026-0085,42,7,106000,1,george.thomas@example.com
+USA,laptop stand,ORD-2026-0086,44,24,59000,0,scarlett.hill@example.com
+GBR,wireless earbuds,ORD-2026-0087,46,6,175000,1,alexander.gray@example.com
+IND,smart home camera,ORD-2026-0088,48,19,51000,1,pooja.chawla@example.com
+DEU,noise cancelling headphones,ORD-2026-0089,50,12,138000,1,felix.hartmann@example.com
+AUS,fitness tracker,ORD-2026-0090,52,21,68000,0,emily.white@example.com
+USA,4k monitor,ORD-2026-0091,2,14,101000,1,jacob.flores@example.com
+GBR,portable monitor,ORD-2026-0092,4,20,54000,1,amelia.green@example.com
+IND,water purifier,ORD-2026-0093,6,8,147000,1,tarun.sethi@example.com
+DEU,wireless mouse,ORD-2026-0094,9,25,42000,0,anna.hoffmann@example.com
+AUS,smart tv,ORD-2026-0095,11,18,88000,1,oliver.james@example.com
+USA,coffee maker,ORD-2026-0096,13,19,61000,1,ella.brooks@example.com
+GBR,standing desk,ORD-2026-0097,15,5,182000,1,thomas.wright@example.com
+IND,tablet case,ORD-2026-0098,17,46,23000,0,meera.sen@example.com
+DEU,robot vacuum,ORD-2026-0099,19,16,97000,1,paul.fischer@example.com
+AUS,portable charger,ORD-2026-0100,21,10,74000,1,harper.jones@example.com
